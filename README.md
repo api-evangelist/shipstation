@@ -1,4 +1,4 @@
-# ShipStation (shipstation)
+# ShipStation
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,93 +66,243 @@
 
 ShipStation is a leading shipping platform for ecommerce businesses providing APIs to integrate shipping workflows into applications. The ShipStation API enables developers to automate order management, create shipments, generate labels, track packages, manage warehouses, and connect to multiple carriers. ShipStation offers both V1 (ssapi.shipstation.com) and V2 (ShipEngine-powered) API versions.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/shipstation/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/shipstation/refs/heads/main/apis.yml)
+**Areas:** ShipStation · E-Commerce · Labels · Logistics · Order Management · Shipping · Warehousing
 
-## Scope
+## ShipStation on APIs.io
 
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for ShipStation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shipstation/](https://apis.io/providers/shipstation/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (11)
 
-- Ecommerce
-- Labels
-- Logistics
-- Order Management
-- Shipping
-- Warehousing
+- [ShipStation V2 API](https://apis.io/apis/shipstation/shipstation-v2-api/) — The ShipStation V2 API is the next-generation shipping and inventory API built on ShipEngine technology. It provides improved endpoints for creating orders,…
+- [ShipStation Accounts API](https://apis.io/apis/shipstation/shipstation-accounts-api/) — Manage ShipStation account settings
+- [ShipStation Carriers API](https://apis.io/apis/shipstation/shipstation-carriers-api/) — Query carriers and services
+- [ShipStation Customers API](https://apis.io/apis/shipstation/shipstation-customers-api/) — Manage customer records
+- [ShipStation Fulfillments API](https://apis.io/apis/shipstation/shipstation-fulfillments-api/) — Manage third-party fulfillments
+- [ShipStation Orders API](https://apis.io/apis/shipstation/shipstation-orders-api/) — Manage customer orders
+- [ShipStation Products API](https://apis.io/apis/shipstation/shipstation-products-api/) — Manage product records
+- [ShipStation Shipments API](https://apis.io/apis/shipstation/shipstation-shipments-api/) — Create and manage shipments
+- [ShipStation Stores API](https://apis.io/apis/shipstation/shipstation-stores-api/) — Manage marketplace store connections
+- [ShipStation Warehouses API](https://apis.io/apis/shipstation/shipstation-warehouses-api/) — Manage warehouse locations
+- [ShipStation Webhooks API](https://apis.io/apis/shipstation/shipstation-webhooks-api/) — Manage webhook subscriptions
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-03-01
-- **Modified:** 2026-05-30
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### AsyncAPI (1)
 
-### ShipStation V1 API
+Event-driven and webhook contracts.
 
-The ShipStation V1 API provides programmatic access to ShipStation's shipping platform for ecommerce businesses. Endpoints cover order management, shipment creation, label generation, carrier rate shopping, package tracking, warehouse management, product management, and store integrations. Authentication uses HTTP Basic auth with API key and secret. Base URL is https://ssapi.shipstation.com with a rate limit of 40 requests per minute.
+- [ShipStation Webhooks](https://apis.io/asyncapis/shipstation/shipstation-webhooks-asyncapi/)
 
-- **Human URL:** [https://www.shipstation.com/docs/api/](https://www.shipstation.com/docs/api/)
+#### Event channels (1)
 
-#### Tags
+Individual events and webhooks the provider emits.
 
-- Ecommerce
-- Labels
-- Order Management
-- Shipping
+- [/shipstation/webhook](https://apis.io/channels/shipstation/shipstation-webhook/)
 
-#### Properties
+#### GraphQL (1)
 
-- [Documentation](https://www.shipstation.com/docs/api/)
-- [OpenAPI](openapi/shipstation-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shipstation-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shipstation-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/shipstation-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [JSON Schema](json-schema/shipstation-order-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/shipstation-shipment-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/shipstation-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/shipstation-rules.yml)
-- [Vocabulary](vocabulary/shipstation-vocabulary.yml)
+GraphQL schemas.
 
-### ShipStation V2 API
+- [Moved to /providers/shipstation/](https://apis.io/graphqls/shipstation/shipstation-graphql/)
 
-The ShipStation V2 API is the next-generation shipping and inventory API built on ShipEngine technology. It provides improved endpoints for creating orders, managing customers, querying order and shipping data, and integrating with ShipStation's multi-carrier shipping platform. Available to Standard plan and higher accounts with the API add-on.
+#### MCP servers (1)
 
-- **Human URL:** [https://docs.shipstation.com/](https://docs.shipstation.com/)
+Model Context Protocol servers that expose the API to agents.
 
-#### Tags
+- [shipstation](https://apis.io/servers/shipstation/shipstation/)
 
-- Ecommerce
-- Labels
-- Order Management
-- Shipping
+#### Agentic access (1)
 
-#### Properties
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Documentation](https://docs.shipstation.com/)
-- [API Reference](https://docs.shipstation.com/rest)
-- [Postman Collection](collections/shipstation-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shipstation-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Shipstation Agentic Access](https://apis.io/agentic-access/shipstation/shipstation-agentic-access/)
 
-## Common Properties
+#### JSON Schema (28)
 
-- [GitHub Organization](https://github.com/shipstation)
-- [LinkedIn](https://www.linkedin.com/company/shipstation)
-- [Documentation](https://www.shipstation.com/docs/api/)
-- [API Reference](https://docs.shipstation.com/)
-- [Getting Started](https://docs.shipstation.com/getting-started)
-- [Authentication](https://www.shipstation.com/docs/api/requirements/)
-- [OpenAPI](https://docs.shipstation.com/openapi/downloads) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Support](https://help.shipstation.com/hc/en-us/articles/360025856212-ShipStation-API)
-- [Terms of Service](https://www.shipstation.com/legal/terms-of-service/)
-- [Privacy Policy](https://www.shipstation.com/legal/privacy-policy/)
+The data models the API reads and writes.
+
+- [Address](https://apis.io/schemas/shipstation/shipstation-address/)
+- [Carrier](https://apis.io/schemas/shipstation/shipstation-carrier/)
+- [CarrierService](https://apis.io/schemas/shipstation/shipstation-carrierservice/)
+- [Customer](https://apis.io/schemas/shipstation/shipstation-customer/)
+- [CustomerPaginatedList](https://apis.io/schemas/shipstation/shipstation-customerpaginatedlist/)
+- [Dimensions](https://apis.io/schemas/shipstation/shipstation-dimensions/)
+- [Fulfillment](https://apis.io/schemas/shipstation/shipstation-fulfillment/)
+- [FulfillmentPaginatedList](https://apis.io/schemas/shipstation/shipstation-fulfillmentpaginatedlist/)
+- [Label](https://apis.io/schemas/shipstation/shipstation-label/)
+- [LabelCreateRequest](https://apis.io/schemas/shipstation/shipstation-labelcreaterequest/)
+- [ShipStation Order](https://apis.io/schemas/shipstation/shipstation-order/)
+- [OrderCreateRequest](https://apis.io/schemas/shipstation/shipstation-ordercreaterequest/)
+- [OrderItem](https://apis.io/schemas/shipstation/shipstation-orderitem/)
+- [OrderPaginatedList](https://apis.io/schemas/shipstation/shipstation-orderpaginatedlist/)
+- [Package](https://apis.io/schemas/shipstation/shipstation-package/)
+- [Product](https://apis.io/schemas/shipstation/shipstation-product/)
+- [ProductPaginatedList](https://apis.io/schemas/shipstation/shipstation-productpaginatedlist/)
+- [Rate](https://apis.io/schemas/shipstation/shipstation-rate/)
+- [RateRequest](https://apis.io/schemas/shipstation/shipstation-raterequest/)
+- [ShipStation Shipment](https://apis.io/schemas/shipstation/shipstation-shipment/)
+- [ShipmentPaginatedList](https://apis.io/schemas/shipstation/shipstation-shipmentpaginatedlist/)
+- [Store](https://apis.io/schemas/shipstation/shipstation-store/)
+- [Tag](https://apis.io/schemas/shipstation/shipstation-tag/)
+- [Warehouse](https://apis.io/schemas/shipstation/shipstation-warehouse/)
+- [WarehouseCreateRequest](https://apis.io/schemas/shipstation/shipstation-warehousecreaterequest/)
+- …and 3 more published on APIs.io
+
+#### JSON Structure (2)
+
+Data models expressed in JSON Structure.
+
+- [Shipstation Order Structure](https://apis.io/json-structure/shipstation/shipstation-order-structure/)
+- [Shipstation Structure](https://apis.io/json-structure/shipstation/shipstation-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shipstation Context](https://apis.io/jsonld/shipstation/shipstation-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [ShipStation API Vocabulary](https://apis.io/vocabularies/shipstation/shipstation-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Shipstation Create Label Example](https://apis.io/examples/shipstation/shipstation-create-label-example/)
+- [Shipstation Create Order Example](https://apis.io/examples/shipstation/shipstation-create-order-example/)
+
+#### Collections (21)
+
+Postman and Open Collection request collections.
+
+- [ShipStation V1 Accounts API](https://apis.io/collections/shipstation/open-shipstation-accounts-api/)
+- [ShipStation V1 Accounts Carriers API](https://apis.io/collections/shipstation/open-shipstation-carriers-api/)
+- [ShipStation V1 Accounts Customers API](https://apis.io/collections/shipstation/open-shipstation-customers-api/)
+- [ShipStation V1 Accounts Fulfillments API](https://apis.io/collections/shipstation/open-shipstation-fulfillments-api/)
+- [ShipStation V1 Accounts Orders API](https://apis.io/collections/shipstation/open-shipstation-orders-api/)
+- [ShipStation V1 Accounts Products API](https://apis.io/collections/shipstation/open-shipstation-products-api/)
+- [ShipStation V1 Accounts Shipments API](https://apis.io/collections/shipstation/open-shipstation-shipments-api/)
+- [ShipStation V1 Accounts Stores API](https://apis.io/collections/shipstation/open-shipstation-stores-api/)
+- [ShipStation V1 API](https://apis.io/collections/shipstation/open-shipstation-v1/)
+- [ShipStation V1 Accounts Warehouses API](https://apis.io/collections/shipstation/open-shipstation-warehouses-api/)
+- [ShipStation V1 Accounts Webhooks API](https://apis.io/collections/shipstation/open-shipstation-webhooks-api/)
+- [ShipStation V1 Accounts API](https://apis.io/collections/shipstation/postman-shipstation-accounts-api/)
+- [ShipStation V1 Accounts Carriers API](https://apis.io/collections/shipstation/postman-shipstation-carriers-api/)
+- [ShipStation V1 Accounts Customers API](https://apis.io/collections/shipstation/postman-shipstation-customers-api/)
+- [ShipStation V1 Accounts Fulfillments API](https://apis.io/collections/shipstation/postman-shipstation-fulfillments-api/)
+- [ShipStation V1 Accounts Orders API](https://apis.io/collections/shipstation/postman-shipstation-orders-api/)
+- [ShipStation V1 Accounts Products API](https://apis.io/collections/shipstation/postman-shipstation-products-api/)
+- [ShipStation V1 Accounts Shipments API](https://apis.io/collections/shipstation/postman-shipstation-shipments-api/)
+- [ShipStation V1 Accounts Stores API](https://apis.io/collections/shipstation/postman-shipstation-stores-api/)
+- [ShipStation V1 Accounts Warehouses API](https://apis.io/collections/shipstation/postman-shipstation-warehouses-api/)
+- [ShipStation V1 Accounts Webhooks API](https://apis.io/collections/shipstation/postman-shipstation-webhooks-api/)
+
+#### Governance rules (3)
+
+Spectral rulesets for the provider's contracts.
+
+- [ShipStation — asyncapi rules](https://apis.io/rules/shipstation/shipstation-asyncapi-spectral-rules/)
+- [ShipStation — jsonschema rules](https://apis.io/rules/shipstation/shipstation-jsonschema-spectral-rules/)
+- [ShipStation API Rules](https://apis.io/rules/shipstation/shipstation-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Shipstation Authentication](https://apis.io/security/shipstation/shipstation-authentication/)
+- [Shipstation Domain Security](https://apis.io/security/shipstation/shipstation-domain-security/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Shipstation Plans Pricing](https://apis.io/plans/shipstation/shipstation-plans-pricing/)
+- [Shipstation Price Estimates](https://apis.io/plans/shipstation/shipstation-price-estimates/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Shipstation Rate Limits](https://apis.io/rate-limits/shipstation/shipstation-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Shipstation Finops](https://apis.io/finops/shipstation/shipstation-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.shipstation.com)
-- [Features](undefined)
-- [Integrations](https://www.shipstation.com/partners/)
-- [L L Ms Txt](https://docs.shipstation.com/llms.txt)
+- [Documentation](https://www.shipstation.com/docs/api/)
+- [Getting started](https://docs.shipstation.com/getting-started)
+- [API reference](https://docs.shipstation.com/)
+- [Pricing](https://www.shipstation.com/pricing/)
+- [Support](https://help.shipstation.com/hc/en-us/articles/360025856212-ShipStation-API)
+- [Blog](https://www.shipstation.com/feed/)
+- [Terms of service](https://www.shipstation.com/legal/terms-of-service/)
+- [Privacy policy](https://www.shipstation.com/legal/privacy-policy/)
+- [GitHub](https://github.com/shipstation)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 56.2** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.7 |
+| Contract quality | 71.2 |
+| Contract governance | 27.3 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 63.2 |
+
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shipstation/](https://apis.io/providers/shipstation/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ShipStation: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/shipstation/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
